@@ -7,7 +7,7 @@ Strategy (deterministic, long only, no lookahead):
       chase hourly spikes), and
     * a trend term: +1 when the 6-bar EMA sits above the 18-bar EMA,
       -1 otherwise (only dip-buy inside an intact uptrend).
-  The top 4 symbols scoring above 0.6 are held at equal weight (capped
+  The top 4 symbols scoring above 0.5 are held at equal weight (capped
   at the 25% per-symbol weight limit), scaled by a market-regime
   exposure factor derived from the median 24h return across the
   universe, so a broad sell-off automatically de-risks toward cash.
@@ -26,7 +26,7 @@ import sys
 MAX_SLIPPAGE_BPS = 250
 REBALANCE_EVERY = 12
 TOP_K = 4
-SCORE_THRESHOLD = 0.6
+SCORE_THRESHOLD = 0.5
 STOP_LOSS = 0.065
 TRAIL_ARM = 0.03
 TRAIL_DROP = 0.04
