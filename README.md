@@ -17,7 +17,7 @@ mean-reversion term (negative volatility-normalised 6h/24h log momentum:
 buy relative laggards after a dip instead of chasing hourly spikes) with
 a trend term (+1 when the 6-bar EMA is above the 18-bar EMA, else -1, so
 dips are only bought inside an intact uptrend). The top 4 symbols scoring
-above 0.6 are held at equal weight, capped at 25% each and scaled by a
+above 0.5 are held at equal weight, capped at 25% each and scaled by a
 market-regime exposure factor from the median 24h universe return, so a
 broad sell-off de-risks toward cash. Between rebalances a 6.5% hard stop
 and a 4% trailing stop (armed after a 3% gain) cut individual losers, and
